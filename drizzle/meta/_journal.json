@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1766318325232,
+      "tag": "0000_handy_songbird",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1766319600527,
+      "tag": "0001_remarkable_chat",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1766843381760,
+      "tag": "0002_mighty_wildside",
+      "breakpoints": true
+    }
+  ]
+}

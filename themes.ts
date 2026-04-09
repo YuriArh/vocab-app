@@ -1,33 +1,36 @@
 import * as Colors from "@tamagui/colors";
 import { createThemes, defaultComponentThemes } from "@tamagui/theme-builder";
 
+// Dark theme: Soft neon purple
 const darkPalette = [
-  "hsla(0, 15%, 1%, 1)",
-  "hsla(30, 15%, 6%, 1)",
-  "hsla(60, 15%, 12%, 1)",
-  "hsla(90, 15%, 17%, 1)",
-  "hsla(120, 15%, 23%, 1)",
-  "hsla(150, 15%, 28%, 1)",
-  "hsla(180, 15%, 34%, 1)",
-  "hsla(210, 15%, 39%, 1)",
-  "hsla(240, 15%, 45%, 1)",
-  "hsla(270, 15%, 50%, 1)",
-  "hsla(0, 15%, 93%, 1)",
-  "hsla(0, 15%, 99%, 1)",
+  "hsla(270, 30%, 8%, 1)", // Deep purple-black background
+  "hsla(270, 35%, 12%, 1)", // Dark purple base
+  "hsla(270, 40%, 16%, 1)", // Darker surface
+  "hsla(270, 45%, 20%, 1)", // Dark surface
+  "hsla(270, 50%, 25%, 1)", // Medium-dark purple
+  "hsla(270, 55%, 32%, 1)", // Mid purple
+  "hsla(270, 60%, 40%, 1)", // Soft neon purple
+  "hsla(270, 65%, 50%, 1)", // Bright neon purple
+  "hsla(270, 60%, 60%, 1)", // Light neon purple
+  "hsla(270, 55%, 70%, 1)", // Very light purple
+  "hsla(270, 40%, 85%, 1)", // Pale purple text
+  "hsla(270, 30%, 95%, 1)", // Almost white with purple tint
 ];
+
+// Light theme: Blue
 const lightPalette = [
-  "hsla(261, 15%, 75%, 1)",
-  "hsla(262, 15%, 72%, 1)",
-  "hsla(263, 15%, 70%, 1)",
-  "hsla(264, 15%, 67%, 1)",
-  "hsla(265, 15%, 64%, 1)",
-  "hsla(266, 15%, 61%, 1)",
-  "hsla(267, 15%, 58%, 1)",
-  "hsla(268, 15%, 56%, 1)",
-  "hsla(269, 15%, 53%, 1)",
-  "hsla(270, 15%, 50%, 1)",
-  "hsla(0, 15%, 15%, 1)",
-  "hsla(0, 15%, 1%, 1)",
+  "hsla(210, 40%, 98%, 1)", // Almost white background
+  "hsla(210, 45%, 94%, 1)", // Very light blue
+  "hsla(210, 50%, 88%, 1)", // Light blue surface
+  "hsla(210, 52%, 82%, 1)", // Lighter blue
+  "hsla(210, 55%, 75%, 1)", // Light-medium blue
+  "hsla(210, 58%, 68%, 1)", // Medium blue
+  "hsla(210, 60%, 60%, 1)", // Blue
+  "hsla(210, 65%, 52%, 1)", // Vibrant blue
+  "hsla(210, 70%, 45%, 1)", // Deep blue
+  "hsla(210, 75%, 38%, 1)", // Darker blue
+  "hsla(210, 80%, 20%, 1)", // Very dark blue text
+  "hsla(210, 60%, 10%, 1)", // Almost black with blue tint
 ];
 
 const lightShadows = {
@@ -79,33 +82,35 @@ const builtThemes = createThemes({
 
   accent: {
     palette: {
+      // Dark accent: Bright neon magenta-purple
       dark: [
-        "hsla(250, 50%, 35%, 1)",
-        "hsla(250, 50%, 38%, 1)",
-        "hsla(250, 50%, 41%, 1)",
-        "hsla(250, 50%, 43%, 1)",
-        "hsla(250, 50%, 46%, 1)",
-        "hsla(250, 50%, 49%, 1)",
-        "hsla(250, 50%, 52%, 1)",
-        "hsla(250, 50%, 54%, 1)",
-        "hsla(250, 50%, 57%, 1)",
-        "hsla(250, 50%, 60%, 1)",
-        "hsla(250, 50%, 90%, 1)",
-        "hsla(250, 50%, 95%, 1)",
+        "hsla(290, 70%, 35%, 1)",
+        "hsla(290, 72%, 40%, 1)",
+        "hsla(290, 74%, 45%, 1)",
+        "hsla(290, 76%, 50%, 1)",
+        "hsla(290, 78%, 55%, 1)",
+        "hsla(290, 80%, 60%, 1)",
+        "hsla(290, 82%, 65%, 1)",
+        "hsla(290, 80%, 70%, 1)",
+        "hsla(290, 75%, 75%, 1)",
+        "hsla(290, 70%, 80%, 1)",
+        "hsla(290, 60%, 90%, 1)",
+        "hsla(290, 50%, 95%, 1)",
       ],
+      // Light accent: Vibrant cyan-blue
       light: [
-        "hsla(250, 50%, 40%, 1)",
-        "hsla(250, 50%, 43%, 1)",
-        "hsla(250, 50%, 46%, 1)",
-        "hsla(250, 50%, 48%, 1)",
-        "hsla(250, 50%, 51%, 1)",
-        "hsla(250, 50%, 54%, 1)",
-        "hsla(250, 50%, 57%, 1)",
-        "hsla(250, 50%, 59%, 1)",
-        "hsla(250, 50%, 62%, 1)",
-        "hsla(250, 50%, 65%, 1)",
-        "hsla(250, 50%, 95%, 1)",
-        "hsla(250, 50%, 95%, 1)",
+        "hsla(190, 75%, 40%, 1)",
+        "hsla(190, 76%, 44%, 1)",
+        "hsla(190, 78%, 48%, 1)",
+        "hsla(190, 80%, 52%, 1)",
+        "hsla(190, 82%, 56%, 1)",
+        "hsla(190, 84%, 60%, 1)",
+        "hsla(190, 82%, 64%, 1)",
+        "hsla(190, 80%, 68%, 1)",
+        "hsla(190, 78%, 72%, 1)",
+        "hsla(190, 75%, 76%, 1)",
+        "hsla(190, 60%, 90%, 1)",
+        "hsla(190, 50%, 95%, 1)",
       ],
     },
   },

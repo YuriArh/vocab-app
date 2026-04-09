@@ -1,0 +1,1 @@
+ALTER TABLE `cards` ADD `examples_translations` text NOT NULL;

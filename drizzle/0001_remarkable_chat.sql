@@ -1,0 +1,1 @@
+ALTER TABLE `cards` RENAME COLUMN "translation" TO "translations";

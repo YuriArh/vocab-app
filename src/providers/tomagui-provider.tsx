@@ -1,12 +1,16 @@
 import { createTamagui, TamaguiProvider } from "tamagui";
 
-import { config as tamahuiConfig } from "../../tamagui.config";
-const config = createTamagui(tamahuiConfig);
+import { useColorScheme } from "react-native";
+import { tamaguiConfig } from "../../tamagui.config";
+const config = createTamagui(tamaguiConfig);
 
-export default function MyTamaguiProvider({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
-  return <TamaguiProvider config={config}>{children}</TamaguiProvider>;
-}
+const MyTamaguiProvider = ({ children }: { children: React.ReactNode }) => {
+  const colorScheme = useColorScheme();
+  return (
+    <TamaguiProvider config={config} defaultTheme={colorScheme!}>
+      {children}
+    </TamaguiProvider>
+  );
+};
+
+export default MyTamaguiProvider;

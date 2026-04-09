@@ -2,13 +2,15 @@ import { defaultConfig } from "@tamagui/config/v4";
 import { createTamagui } from "tamagui";
 import { themes } from "./themes";
 
-export const config = createTamagui({
+export const tamaguiConfig = createTamagui({
   ...defaultConfig,
   themes,
 });
 
-type OurConfig = typeof config;
+export default tamaguiConfig;
+
+export type Conf = typeof tamaguiConfig;
 
 declare module "tamagui" {
-  interface TamaguiCustomConfig extends OurConfig {}
+  interface TamaguiCustomConfig extends Conf {}
 }
